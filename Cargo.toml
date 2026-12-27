@@ -1,0 +1,26 @@
+[package]
+name = "atlas-074-replicanttr8s"
+version = "0.3.0"
+edition = "2024"
+license = "MIT"
+description = "TR-8S clone (ACB 808/909/707/727/606/CR-78 + FM + samples)"
+repository = "https://github.com/offlineartisan/atlas-074-replicanttr8s"
+
+[lib]
+name = "atlas_074_replicanttr8s"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = ["clap"]
+clap = ["gedk/bundled-fonts", "gedk/renderer-software"]
+
+[dependencies]
+gedk-fx-audio = { git = "https://github.com/offlineartisan/gedk.git", package = "gedk-fx-audio" }
+gedk = { git = "https://github.com/offlineartisan/gedk.git", package = "gedk", default-features = false }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+x11rb = "0.13.2"
+
+[profile.release]
+debug = false
+strip = "debuginfo"
