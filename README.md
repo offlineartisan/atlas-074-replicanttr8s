@@ -1,10 +1,16 @@
 # atlas-074-replicanttr8s
 
-TR-8S clone (ACB 808/909/707/727/606/CR-78 + FM + samples)
+**Circuit kit** · Program kick, snare and metal percussion.
+
+![Atlas 074 Circuit kit CLAP editor with Pitch, Decay, Metal and Drive controls](docs/screenshot.png)
+
+[More in Drums and beats](https://github.com/offlineartisan/gedk-atlas#drums-and-beats) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [DanimanX/ReplicantTr8s](https://github.com/DanimanX/ReplicantTr8s) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — TR-8S clone (ACB 808/909/707/727/606/CR-78 + FM + samples)
 
 ## Download (Linux & macOS CLAP)
 
