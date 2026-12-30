@@ -1,6 +1,6 @@
 [package]
 name = "atlas-074-replicanttr8s"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "TR-8S clone (ACB 808/909/707/727/606/CR-78 + FM + samples)"
